@@ -1,6 +1,6 @@
 ### Tono Documentation
 Welcome to the Tono documentation. If you have not made a plugin for tono before you can start here:
-- [[Introduction]]
+- [[Introduction|Home]]
 - [[Getting Started]]
 
 And then head to the language specific docs:
