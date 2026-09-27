@@ -1,6 +1,7 @@
 To make a plugin for Tono simply start off by creating a new project folder in your preferred IDE (or repo if you want automatic updates) with the following file:
 
-```json
+`meta.json`
+```js
 {
   "name": "Radio Plugin", // display name
   "id": "com.name.author", // unique id
