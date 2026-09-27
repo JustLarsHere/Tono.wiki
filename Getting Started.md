@@ -14,12 +14,12 @@ To make a plugin for Tono simply start off by creating a new project folder in y
 
 It is important to decide now whether you wish to make your plugin in Rust or JS.
 
-Since Tono is made with Tauri, plugins made in Rust are executed in the backend, and has a lot of technical audio capabilities.
-On the other hand plugins made in JS run on the frontend in a local webserver, meaning it does NOT have any access to os-level libs. 
+Since Tono is made with Tauri, plugins made in Rust are executed in the backend, and have a lot of technical audio capabilities.
+On the other hand plugins made in JS run on the frontend in a local webserver, meaning they do not have the same level of access to system libs. 
 
-Performance wise, Rust does not necessarily have an edge over JS in audio, the difference being negligible.
+Performance wise, Rust does not necessarily have an edge over JS in audio, the overhead difference being negligible.
 
-Due to the contexts in which they run JS is generally regarded as the safer option, although what you choose is more about personal preference. If you have not coded a lot before, JS is recommended.
+Due to the contexts in which they run JS is generally regarded as the safer option for unexperienced developers, although what you choose depends on personal preference.
 
 [[JS Documentation|JavaScript]] - [[Rust Documentation|Rust]]
 
